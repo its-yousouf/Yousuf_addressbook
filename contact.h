@@ -14,6 +14,10 @@ typedef struct {
     int contactCount;
 } AddressBook;
 
+int validate_name(char *str1);
+int validate_phone(char *str2);
+int validate_email(char *str3);
+
 void createContact(AddressBook *addressBook);
 void searchContact(AddressBook *addressBook);
 void editContact(AddressBook *addressBook);
